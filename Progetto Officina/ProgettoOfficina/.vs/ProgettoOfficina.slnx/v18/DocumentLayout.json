@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\massi\\Programmazione\\Progetti\\C#\\API\\ProgettoOfficina\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AF82DBDC-4704-D22D-4ECE-646D82FEDA1C}|ProgettoOfficina.csproj|c:\\users\\massi\\programmazione\\progetti\\c#\\api\\progettoofficina\\controllers\\interventipertargacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF82DBDC-4704-D22D-4ECE-646D82FEDA1C}|ProgettoOfficina.csproj|solutionrelative:controllers\\interventipertargacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF82DBDC-4704-D22D-4ECE-646D82FEDA1C}|ProgettoOfficina.csproj|c:\\users\\massi\\programmazione\\progetti\\c#\\api\\progettoofficina\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AF82DBDC-4704-D22D-4ECE-646D82FEDA1C}|ProgettoOfficina.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF82DBDC-4704-D22D-4ECE-646D82FEDA1C}|ProgettoOfficina.csproj|c:\\users\\massi\\programmazione\\progetti\\c#\\api\\progettoofficina\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF82DBDC-4704-D22D-4ECE-646D82FEDA1C}|ProgettoOfficina.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF82DBDC-4704-D22D-4ECE-646D82FEDA1C}|ProgettoOfficina.csproj|c:\\users\\massi\\programmazione\\progetti\\c#\\api\\progettoofficina\\models\\funzioni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF82DBDC-4704-D22D-4ECE-646D82FEDA1C}|ProgettoOfficina.csproj|solutionrelative:models\\funzioni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF82DBDC-4704-D22D-4ECE-646D82FEDA1C}|ProgettoOfficina.csproj|c:\\users\\massi\\programmazione\\progetti\\c#\\api\\progettoofficina\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF82DBDC-4704-D22D-4ECE-646D82FEDA1C}|ProgettoOfficina.csproj|solutionrelative:controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF82DBDC-4704-D22D-4ECE-646D82FEDA1C}|ProgettoOfficina.csproj|c:\\users\\massi\\programmazione\\progetti\\c#\\api\\progettoofficina\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AF82DBDC-4704-D22D-4ECE-646D82FEDA1C}|ProgettoOfficina.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF82DBDC-4704-D22D-4ECE-646D82FEDA1C}|ProgettoOfficina.csproj|c:\\users\\massi\\programmazione\\progetti\\c#\\api\\progettoofficina\\controllers\\interventocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF82DBDC-4704-D22D-4ECE-646D82FEDA1C}|ProgettoOfficina.csproj|solutionrelative:controllers\\interventocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\massi\\Programmazione\\Progetti\\C#\\API\\ProgettoOfficina\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\massi\\Programmazione\\Progetti\\C#\\API\\ProgettoOfficina\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvwsAAACsAgAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-17T20:12:12.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Funzioni.cs",
+              "DocumentMoniker": "C:\\Users\\massi\\Programmazione\\Progetti\\C#\\API\\ProgettoOfficina\\Models\\Funzioni.cs",
+              "RelativeDocumentMoniker": "Models\\Funzioni.cs",
+              "ToolTip": "C:\\Users\\massi\\Programmazione\\Progetti\\C#\\API\\ProgettoOfficina\\Models\\Funzioni.cs",
+              "RelativeToolTip": "Models\\Funzioni.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T20:08:22.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\massi\\Programmazione\\Progetti\\C#\\API\\ProgettoOfficina\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\massi\\Programmazione\\Progetti\\C#\\API\\ProgettoOfficina\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-17T20:01:38.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InterventoController.cs",
+              "DocumentMoniker": "C:\\Users\\massi\\Programmazione\\Progetti\\C#\\API\\ProgettoOfficina\\Controllers\\InterventoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InterventoController.cs",
+              "ToolTip": "C:\\Users\\massi\\Programmazione\\Progetti\\C#\\API\\ProgettoOfficina\\Controllers\\InterventoController.cs",
+              "RelativeToolTip": "Controllers\\InterventoController.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAwwGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:46:52.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InterventiPerTargaController.cs",
+              "DocumentMoniker": "C:\\Users\\massi\\Programmazione\\Progetti\\C#\\API\\ProgettoOfficina\\Controllers\\InterventiPerTargaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InterventiPerTargaController.cs",
+              "ToolTip": "C:\\Users\\massi\\Programmazione\\Progetti\\C#\\API\\ProgettoOfficina\\Controllers\\InterventiPerTargaController.cs",
+              "RelativeToolTip": "Controllers\\InterventiPerTargaController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAqwBQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:46:27.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClienteController.cs",
+              "DocumentMoniker": "C:\\Users\\massi\\Programmazione\\Progetti\\C#\\API\\ProgettoOfficina\\Controllers\\ClienteController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClienteController.cs",
+              "ToolTip": "C:\\Users\\massi\\Programmazione\\Progetti\\C#\\API\\ProgettoOfficina\\Controllers\\ClienteController.cs",
+              "RelativeToolTip": "Controllers\\ClienteController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:15:29.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\massi\\Programmazione\\Progetti\\C#\\API\\ProgettoOfficina\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\massi\\Programmazione\\Progetti\\C#\\API\\ProgettoOfficina\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAIwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:33:40.326Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

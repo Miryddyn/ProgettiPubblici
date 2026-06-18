@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <title>Gestione Officina</title>
+  <link rel="stylesheet" href="CSS/MyStyle.css">
+</head>
+
+<body class="gradient-custom w-100 text-light">
+  <header class="mt-2">
+
+  </header>
+  <main class="container fluid mt-2">
+    <h1 class="text-center">Gestionale Officina</h1>
+    <p class="text-center">Benvenuto nel gestionale dell'officina! Utilizza il menu in alto per navigare tra le diverse
+      sezioni.</p>
+    <div class="text-center mt-4">
+      <img src="Immages/Officina.jpg" alt="Officina" class="img-fluid rounded" style="max-height: 700px;">
+    </div>
+  </main>
+  <!-- Modale di LogIn -->
+  <div class="modal fade" id="modaleLogIn" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="false">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content" style="border: 3px ridge black; background-color: grey;">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">Login</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="mb-3">
+              <label for="input-User" class="form-label">Utente</label>
+              <input type="text" class="form-control" id="input-User" autocomplete="username">
+            </div>
+            <div class="mb-3">
+              <label for="input-Password" class="form-label">Password</label>
+              <input type="password" class="form-control" id="input-Password" autocomplete="password">
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" onclick="dismissModal()">Chiudi</button>
+          <button type="button" class="btn btn-primary" onclick="verificaUtente()">Login</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+    crossorigin="anonymous"></script>
+  <script src="js/load_page.js"> </script>
+  <script src="js/login_utente.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>Lista Interventi</title>
+    <link rel="stylesheet" href="CSS/MyStyle.css">
+</head>
+
+<body class="gradient-custom w-100 text-light ">
+    <header class="mt-2">
+
+    </header>
+    <main class="container fluid mt-2">
+        <form class="row gx-1 gy-2 align-items-center" id="Ricerca">
+            <div class="col-sm-7">
+                <h1>Lista Interventi</h1>
+            </div>
+            <div class="col-sm-2">
+                <label class="col-form-label text-sm-end w-100" for="search-targ">Ricerca per targa</label>
+            </div>
+            <div class="col-sm-2">
+                <input type="text" class="form-control" id="search-targ" maxlength="10" style="width:100px; text-transform: uppercase;" pattern="^[A-Z0-9]+$" />
+            </div>
+            <div class="col-sm-1">
+                <button type="button" class="btn btn-primary" onclick="verificaTarga()" id="puls-cerca">🔍</button>
+            </div>
+        </form>
+        <div class="table-responsive" style="max-height:800px; overflow-y: auto;height:90%">
+            <table class="table table-dark container-fluid" style="color:white; text-align: center;">
+                <thead class="table-dark sticky-top">
+                    <tr>
+                        <th>Targa</th>
+                        <th>Modello</th>
+                        <th>Marca</th>
+                        <th>Anno</th>
+                        <th>Prezzo</th>
+                        <th>Stato</th>
+                        <th>Data di Ingresso</th>
+                        <th>Nominativo Cliente</th>
+                        <th>Azioni</th>
+                    </tr>
+                </thead>
+                <tbody id="contenuto-tabella">
+                    <!-- Interventi will be populated here -->
+                </tbody>
+            </table>
+        </div>
+    </main>
+    <!-- Modale di aggiornamento -->
+    <div class="modal fade" id="modaleAggiornamento" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content" style="border: 3px ridge black; background-color: grey;">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Aggiornamento</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mt-3">
+                        <label for="update-cli" class="form-label">Cliente</label>
+                        <select class="form-select" id="update-cli">
+                            <option value="">Seleziona Cliente</option>
+                        </select>
+                    </div>
+                    <div class="mt-3">
+                        <label for="update-targ" class="form-label">Targa</label>
+                        <input type="text" class="form-control" id="update-targ" />
+                    </div>
+                    <div class="mt-3">
+                        <label for="update-mode" class="form-label">Modello</label>
+                        <input type="text" class="form-control" id="update-mode" />
+                    </div>
+                    <div class="mt-3">
+                        <label for="update-marc" class="form-label">Marca</label>
+                        <input type="text" class="form-control" id="update-marc" />
+                    </div>
+                    <div class="mt-3">
+                        <label for="update-anno" class="form-label">Anno</label>
+                        <input type="text" class="form-control" id="update-anno" />
+                    </div>
+                    <div class="mt-3">
+                        <label for="update-prez" class="form-label">Prezzo</label>
+                        <input type="text" class="form-control" id="update-prez" />
+                    </div>
+                    <div class="mt-3">
+                        <label for="update-stat" class="form-label">Stato</label>
+                        <select class="form-select" id="update-stat">
+                            <option value="da fare">Da fare</option>
+                            <option value="in corso">In corso</option>
+                            <option value="completato">Completato</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Chiudi</button>
+                    <button type="button" class="btn btn-primary" onclick="effettuaModifica(this)" id="puls-salva"
+                        data-codice="">Salva</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <script src="js/load_page.js"> </script>
+    <script src="js/script_int_list.js"></script>
+</body>
+
+</html>
